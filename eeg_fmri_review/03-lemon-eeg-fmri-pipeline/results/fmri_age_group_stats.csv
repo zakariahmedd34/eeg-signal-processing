@@ -1,0 +1,5 @@
+feature,n_regions_older_lower,n_sig_fdr,n_sig_older_lower,n_sig_older_higher,median_t,published_direction
+sd_bold,62,3,3,0,-1.4479456205500227,older lower (Kumral 2020)
+alff,60,2,2,0,-1.157810976202498,older lower (Zhong & Chen 2022)
+falff,49,0,0,0,-0.6922905195160084,not reported
+mean_freq,26,0,0,0,0.37003158749054377,older HIGHER (Zhong & Chen 2022)

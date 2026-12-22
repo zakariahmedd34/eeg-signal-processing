@@ -1,0 +1,6 @@
+test,minimal_effect_80pct,power_for_d_0p5,power_for_d_0p8,power_for_r_0p3,power_for_r_0p5
+group difference 10 vs 10,d = 1.32,0.19,0.4,,
+group difference 20 vs 20,d = 0.91,0.34,0.69,,
+"correlation, n = 10",r = 0.79,,,0.13,0.31
+"correlation, n = 20",r = 0.59,,,0.25,0.62
+"correlation, n = 40",r = 0.43,,,0.47,0.92

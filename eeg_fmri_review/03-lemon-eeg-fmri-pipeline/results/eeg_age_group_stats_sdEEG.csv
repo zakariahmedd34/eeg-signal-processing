@@ -1,0 +1,9 @@
+method,band,n_regions_older_lower,n_sig_fdr,n_sig_fdr_older_lower,n_sig_fdr_older_higher,median_t,kumral_2020_direction
+MNE,delta,64,18,18,0,-1.9566859214189616,older lower
+MNE,theta,68,32,32,0,-2.2468564873944934,older lower
+MNE,alpha,60,0,0,0,-1.1873214836199215,older lower
+MNE,beta,16,0,0,0,0.523047335737896,older HIGHER
+eLORETA,delta,64,18,18,0,-2.1651046791253323,older lower
+eLORETA,theta,68,24,24,0,-2.298268628864774,older lower
+eLORETA,alpha,60,0,0,0,-1.1857229494123573,older lower
+eLORETA,beta,17,0,0,0,0.5251280056978178,older HIGHER

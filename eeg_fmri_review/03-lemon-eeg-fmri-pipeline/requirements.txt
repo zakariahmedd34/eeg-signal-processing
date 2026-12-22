@@ -1,0 +1,15 @@
+# 03-pipeline-development environment (separate from the main project and from mini-project-2)
+mne==1.13.2
+nibabel==5.5.0
+nilearn
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+statsmodels
+dipy
+python-picard
+ipykernel
+jupyter_client
+nbformat

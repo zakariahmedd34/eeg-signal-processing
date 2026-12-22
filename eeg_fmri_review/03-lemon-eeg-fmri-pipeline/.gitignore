@@ -1,0 +1,6 @@
+# too big for git / can be re-made
+.venv/
+data_raw/
+results/derivatives/
+results/eeg_cache/
+.github/modernize/
